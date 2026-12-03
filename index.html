@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="mr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हॉटेल न्यू साईलीला | Hotel New Sailila - निमगाव पागा, संगमनेर</title>
+    <meta name="description" content="हॉटेल न्यू साईलीला, निमगाव पागा, संगमनेर, अहिल्यानगर - अस्सल पै. काळा रस्सा, स्पेशल ढवारा जेवण, मटण, चिकन, मासे आणि व्हेज थाळी.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Yatra One, Noto Sans Devanagari & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Yatra+One&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0a0a0a',
+                        charcoal: '#141414',
+                        carddark: '#1c1c1e',
+                        gold: '#f5b700',
+                        goldlight: '#facc15',
+                        spice: '#dc2626',
+                        warmwhite: '#faf8f5'
+                    },
+                    fontFamily: {
+                        display: ['"Yatra One"', '"Noto Sans Devanagari"', 'serif'],
+                        sans: ['"Poppins"', '"Noto Sans Devanagari"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+            background-color: #0a0a0a;
+            color: #f4f4f5;
+            overflow-x: hidden;
+        }
+
+        .font-marathi-display {
+            font-family: 'Yatra One', 'Noto Sans Devanagari', serif;
+        }
+
+        /* Brand Logo Badge matching hotel saililla.jpg */
+        .sailila-logo-badge {
+            background: linear-gradient(135deg, #facc15 0%, #f5b700 65%, #d97706 100%);
+            box-shadow: 0 8px 30px rgba(245, 183, 0, 0.38);
+        }
+
+        /* Authentic Indian Veg & Non-Veg Symbols */
+        .veg-icon {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #16a34a;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #ffffff;
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+        .veg-icon::after {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #16a34a;
+            border-radius: 9999px;
+        }
+
+        .nonveg-icon {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #dc2626;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #ffffff;
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+        .nonveg-icon::after {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #dc2626;
+            border-radius: 9999px;
+        }
+
+        /* ==================== ROYAL TUTARI / PUNGANI ANIMATIONS ==================== */
+        @keyframes tutariBlowLeft {
+            0%, 100% { transform: rotate(-3deg) scale(1); }
+            50% { transform: rotate(4deg) scale(1.04); }
+        }
+        @keyframes tutariBlowRight {
+            0%, 100% { transform: scaleX(-1) rotate(-3deg) scale(1); }
+            50% { transform: scaleX(-1) rotate(4deg) scale(1.04); }
+        }
+        @keyframes soundWavePulse {
+            0% { opacity: 0.9; transform: scale(0.85); }
+            100% { opacity: 0; transform: scale(1.45); }
+        }
+        @keyframes crownFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+
+        .tutari-left {
+            animation: tutariBlowLeft 1.9s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        .tutari-right {
+            animation: tutariBlowRight 1.9s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        .sound-wave {
+            animation: soundWavePulse 1.6s ease-out infinite;
+            transform-origin: center;
+        }
+        .crown-float {
+            animation: crownFloat 3s ease-in-out infinite;
+        }
+
+        /* ==================== SEAMLESS MARQUEE ANIMATIONS ==================== */
+        .marquee-wrapper {
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+        }
+
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            gap: 1.25rem;
+            will-change: transform;
+        }
+
+        /* Row 1: Right to Left */
+        .marquee-rtl {
+            animation: scrollRTL 38s linear infinite;
+        }
+
+        /* Row 2: Left to Right */
+        .marquee-ltr {
+            animation: scrollLTR 40s linear infinite;
+        }
+
+        /* Pause smoothly on hover */
+        .marquee-wrapper:hover .marquee-track {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollRTL {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        @keyframes scrollLTR {
+            0% { transform: translateX(-50%); }
+            100% { transform: translateX(0); }
+        }
+
+        /* Subtle scroll-reveal transition */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.65s ease, transform 0.65s ease;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hide horizontal scrollbar on tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+    <!-- ==================== ROYAL MAHARASHTRIAN TUTARI OPENING WELCOME SPLASH ==================== -->
+    <div id="welcome-splash" class="fixed inset-0 z-50 bg-obsidian flex flex-col items-center justify-center px-4 text-center transition-opacity duration-700">
+        <!-- Ambient Radial Gold Glow -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(245,183,0,0.22)_0%,rgba(10,10,10,0.98)_70%)] pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-4xl w-full flex flex-col items-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-goldlight text-xs sm:text-sm font-bold tracking-widest uppercase mb-6">
+                <i class="fa-solid fa-crown text-gold"></i>
+                <span>शाही स्वागत • निमगाव पागा, संगमनेर</span>
+            </span>
+
+            <!-- Flanking Tutari Musicians + Centered Hotel New Sailila Emblem -->
+            <div class="flex items-center justify-center gap-3 sm:gap-8 md:gap-12 w-full my-2">
+                <!-- Left Maharashtrian Tutari / Pungani Player -->
+                <div class="w-24 sm:w-36 md:w-44 tutari-left flex-shrink-0">
+                    <svg viewBox="0 0 180 180" class="w-full h-auto drop-shadow-[0_0_18px_rgba(245,183,0,0.45)]" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="tutariGoldL" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#fef08a"/>
+                                <stop offset="50%" stop-color="#f5b700"/>
+                                <stop offset="100%" stop-color="#b45309"/>
+                            </linearGradient>
+                            <linearGradient id="turbanRedL" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#dc2626"/>
+                                <stop offset="100%" stop-color="#f59e0b"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Sound Waves -->
+                        <path class="sound-wave" d="M148 32 Q165 45 148 62" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+                        <path class="sound-wave" style="animation-delay:0.4s" d="M158 24 Q178 45 158 70" fill="none" stroke="#f5b700" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Traditional Pheta (Turban) -->
+                        <ellipse cx="64" cy="64" rx="24" ry="18" fill="url(#turbanRedL)"/>
+                        <path d="M42 62 Q64 42 86 62 Q72 54 42 62 Z" fill="#facc15"/>
+                        <path d="M44 74 L35 112 L47 108 L52 78 Z" fill="#dc2626"/>
+                        <!-- Face & Tilak -->
+                        <circle cx="66" cy="76" r="15" fill="#d97706"/>
+                        <circle cx="73" cy="72" r="2" fill="#dc2626"/>
+                        <!-- Kurta Body -->
+                        <path d="M40 155 Q44 102 66 96 Q88 102 94 155 Z" fill="#faf8f5" stroke="#f5b700" stroke-width="2"/>
+                        <path d="M45 115 L88 135" stroke="#dc2626" stroke-width="6"/>
+                        <!-- Curved Maharashtrian Tutari Horn -->
+                        <path d="M78 80 Q112 78 124 55 Q132 36 112 34 Q96 34 102 52 Q108 66 138 44" fill="none" stroke="url(#tutariGoldL)" stroke-width="7" stroke-linecap="round"/>
+                        <polygon points="134,36 154,24 148,56" fill="url(#tutariGoldL)"/>
+                    </svg>
+                </div>
+
+                <!-- Centered Hotel New Sailila Emblem -->
+                <div class="crown-float flex flex-col items-center">
+                    <div class="relative p-1.5 rounded-3xl bg-gradient-to-tr from-gold via-amber-300 to-amber-600 shadow-[0_0_45px_rgba(245,183,0,0.45)]">
+                        <img src="hotel saililla.jpg" alt="हॉटेल न्यू साईलीला"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                             class="w-36 h-36 sm:w-48 sm:h-48 md:w-56 md:h-56 rounded-2xl object-cover bg-obsidian">
+                        <!-- Custom Black & Gold Splash SVG Fallback matching hotel saililla.jpg -->
+                        <div style="display:none;" class="w-44 h-44 sm:w-56 sm:h-56 rounded-2xl bg-obsidian flex-col items-center justify-center p-4 relative overflow-hidden">
+                            <svg viewBox="0 0 240 240" class="w-full h-full">
+                                <path d="M35,38 Q120,16 205,36 Q226,120 202,204 Q120,224 38,202 Q16,120 35,38 Z" fill="#f5b700"/>
+                                <rect x="44" y="44" width="152" height="152" fill="none" stroke="#141414" stroke-width="2.5"/>
+                                <rect x="148" y="54" width="12" height="12" fill="#fff" stroke="#16a34a" stroke-width="2"/>
+                                <circle cx="154" cy="60" r="3.5" fill="#16a34a"/>
+                                <rect x="164" y="54" width="12" height="12" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+                                <circle cx="170" cy="60" r="3.5" fill="#dc2626"/>
+                                <text x="120" y="92" text-anchor="middle" fill="#141414" font-family="Yatra One, serif" font-size="26" font-weight="bold">हॉटेल न्यू</text>
+                                <text x="120" y="136" text-anchor="middle" fill="#141414" font-family="Yatra One, serif" font-size="44" font-weight="bold">साईलीला</text>
+                                <ellipse cx="120" cy="176" rx="34" ry="14" fill="#d4d4d8" stroke="#141414" stroke-width="2"/>
+                                <circle cx="110" cy="175" r="6" fill="#991b1b"/>
+                                <circle cx="128" cy="175" r="6" fill="#b45309"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Maharashtrian Tutari / Pungani Player (Mirrored) -->
+                <div class="w-24 sm:w-36 md:w-44 tutari-right flex-shrink-0">
+                    <svg viewBox="0 0 180 180" class="w-full h-auto drop-shadow-[0_0_18px_rgba(245,183,0,0.45)]" aria-hidden="true">
+                        <path class="sound-wave" d="M148 32 Q165 45 148 62" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+                        <path class="sound-wave" style="animation-delay:0.4s" d="M158 24 Q178 45 158 70" fill="none" stroke="#f5b700" stroke-width="2.5" stroke-linecap="round"/>
+                        <ellipse cx="64" cy="64" rx="24" ry="18" fill="url(#turbanRedL)"/>
+                        <path d="M42 62 Q64 42 86 62 Q72 54 42 62 Z" fill="#facc15"/>
+                        <path d="M44 74 L35 112 L47 108 L52 78 Z" fill="#dc2626"/>
+                        <circle cx="66" cy="76" r="15" fill="#d97706"/>
+                        <circle cx="73" cy="72" r="2" fill="#dc2626"/>
+                        <path d="M40 155 Q44 102 66 96 Q88 102 94 155 Z" fill="#faf8f5" stroke="#f5b700" stroke-width="2"/>
+                        <path d="M45 115 L88 135" stroke="#dc2626" stroke-width="6"/>
+                        <path d="M78 80 Q112 78 124 55 Q132 36 112 34 Q96 34 102 52 Q108 66 138 44" fill="none" stroke="url(#tutariGoldL)" stroke-width="7" stroke-linecap="round"/>
+                        <polygon points="134,36 154,24 148,56" fill="url(#tutariGoldL)"/>
+                    </svg>
+                </div>
+            </div>
+
+            <h2 class="font-marathi-display text-3xl sm:text-5xl text-goldlight mt-4 tracking-wide">
+                हॉटेल न्यू साईलीला
+            </h2>
+            <p class="text-zinc-300 text-sm sm:text-base mt-1.5 max-w-md">
+                अस्सल पै. काळा रस्सा • स्पेशल ढवारा जेवण • निमगाव पागा, संगमनेर
+            </p>
+
+            <!-- Interactive Fanfare & Enter Controls -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mt-6">
+                <button onclick="playTutariFanfare()" class="px-5 py-2.5 rounded-xl bg-charcoal border border-gold/50 text-goldlight hover:bg-gold hover:text-obsidian font-bold text-xs sm:text-sm transition flex items-center gap-2">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <span>तुतारी नाद ऐका</span>
+                </button>
+                <button onclick="dismissWelcomeSplash()" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-gold to-goldlight text-obsidian font-extrabold text-xs sm:text-sm shadow-lg hover:scale-105 transition flex items-center gap-2">
+                    <span>हॉटेलमध्ये प्रवेश करा</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOP CONTACT BAR ==================== -->
+    <div class="bg-obsidian text-amber-100 text-xs sm:text-sm py-2 px-4 border-b border-gold/20">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3 sm:gap-5">
+                <a href="tel:+917498604825" class="hover:text-goldlight transition flex items-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-phone text-gold"></i> 74986 04825
+                </a>
+                <span class="text-zinc-600 hidden sm:inline">|</span>
+                <a href="tel:+919975437181" class="hover:text-goldlight transition flex items-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-mobile-screen text-gold"></i> 9975437181
+                </a>
+            </div>
+            <a href="https://maps.app.goo.gl/Tyn1wA2LekA7MXY69?g_st=ic" target="_blank" rel="noopener"
+               class="flex items-center gap-2 text-amber-200/90 hover:text-goldlight transition text-center">
+                <i class="fa-solid fa-location-dot text-spice"></i>
+                <span>पत्ता: निमगाव पागा, संगमनेर, अहिल्यानगर • रोज सकाळी ११ ते रात्री ११</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY NAVBAR ==================== -->
+    <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-gold/25 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <img src="hotel saililla.jpg" alt="हॉटेल न्यू साईलीला लोगो"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                         class="h-14 w-14 rounded-xl object-cover border-2 border-gold shadow-md">
+                    <div style="display:none;" class="sailila-logo-badge px-3 py-1.5 rounded-xl border-2 border-obsidian flex-col items-center justify-center leading-none transform group-hover:scale-105 transition">
+                        <div class="flex items-center gap-1 mb-0.5">
+                            <span class="text-[10px] font-extrabold text-obsidian tracking-wide">हॉटेल न्यू</span>
+                            <span class="veg-icon !w-3 !h-3"></span>
+                            <span class="nonveg-icon !w-3 !h-3"></span>
+                        </div>
+                        <span class="font-marathi-display text-xl text-obsidian tracking-tight">साईलीला</span>
+                    </div>
+                    <div>
+                        <div class="font-marathi-display text-lg sm:text-xl text-goldlight leading-tight">हॉटेल न्यू साईलीला</div>
+                        <div class="text-[11px] text-zinc-400 tracking-wider uppercase">Hotel New Sailila • Nimgaon Paga</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-zinc-200">
+                    <a href="#home" class="hover:text-goldlight transition">मुख्य पान</a>
+                    <a href="#about" class="hover:text-goldlight transition text-goldlight font-semibold">आमच्याबद्दल</a>
+                    <a href="#dishes" class="hover:text-goldlight transition">खास पदार्थ</a>
+                    <a href="#dhawara" class="hover:text-goldlight transition">ढवारा स्पेशल</a>
+                    <a href="#menu" class="hover:text-goldlight transition">मेनू कार्ड</a>
+                    <a href="#gallery" class="hover:text-goldlight transition">गॅलरी</a>
+                    <a href="#location" class="hover:text-goldlight transition">पत्ता व नकाशा</a>
+                </nav>
+
+                <!-- Direct Call & Mobile Menu -->
+                <div class="flex items-center gap-2.5">
+                    <a href="tel:+917498604825" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold to-goldlight text-obsidian font-bold text-sm shadow-lg hover:brightness-110 transition">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>74986 04825</span>
+                    </a>
+                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-charcoal border border-zinc-800 text-goldlight hover:bg-zinc-800 transition" aria-label="Menu">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-charcoal border-t border-zinc-800 px-4 pt-2 pb-5 space-y-1.5">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-zinc-200 hover:bg-zinc-800 hover:text-goldlight font-medium">मुख्य पान</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-goldlight hover:bg-zinc-800 font-semibold">आमच्याबद्दल (संचालक)</a>
+            <a href="#dishes" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-zinc-200 hover:bg-zinc-800 hover:text-goldlight font-medium">खास पदार्थ</a>
+            <a href="#dhawara" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-zinc-200 hover:bg-zinc-800 hover:text-goldlight font-medium">स्पेशल ढवारा जेवण</a>
+            <a href="#menu" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-zinc-200 hover:bg-zinc-800 hover:text-goldlight font-medium">मेनू कार्ड</a>
+            <a href="#gallery" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-zinc-200 hover:bg-zinc-800 hover:text-goldlight font-medium">गॅलरी (Instagram)</a>
+            <a href="#location" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-zinc-200 hover:bg-zinc-800 hover:text-goldlight font-medium">पत्ता व Google Map</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative min-h-[86vh] flex items-center justify-center overflow-hidden bg-obsidian">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1920&q=80"
+             alt="अस्सल महाराष्ट्रीयन काळा रस्सा आणि थाळी"
+             onerror="this.src='https://placehold.co/1920x1080/141414/f5b700?text=Hotel+New+Sailila'"
+             class="absolute inset-0 w-full h-full object-cover opacity-30 scale-105">
+        <div class="absolute inset-0 bg-gradient-to-b from-obsidian/85 via-obsidian/70 to-obsidian"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 text-center">
+
+            <!-- Social & Veg/Non-Veg Badges -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mb-6">
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener"
+                   class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal/90 border border-gold/40 text-amber-200 text-xs sm:text-sm font-medium hover:border-goldlight transition shadow-lg">
+                    <i class="fa-brands fa-instagram text-pink-500 text-base"></i>
+                    <span>@hotel_sailila.nimgaonbk</span>
+                    <span class="text-goldlight font-bold">• 485 Posts • 27.4K Followers</span>
+                </a>
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-charcoal/90 border border-zinc-700 text-zinc-200 text-xs sm:text-sm font-medium">
+                    <span class="veg-icon"></span>
+                    <span class="nonveg-icon"></span>
+                    <span>व्हेज & नॉन-व्हेज फॅमिली रेस्टॉरंट</span>
+                </div>
+            </div>
+
+            <!-- Flanking Tutari Musicians + Centered Hero Brand Logo -->
+            <div class="flex items-center justify-center gap-2 sm:gap-6 md:gap-10 mb-6">
+                <!-- Left Hero Tutari -->
+                <div class="hidden sm:block w-24 md:w-32 tutari-left flex-shrink-0 opacity-90">
+                    <svg viewBox="0 0 180 180" class="w-full h-auto" aria-hidden="true">
+                        <ellipse cx="64" cy="64" rx="24" ry="18" fill="#dc2626"/>
+                        <path d="M42 62 Q64 42 86 62 Q72 54 42 62 Z" fill="#facc15"/>
+                        <circle cx="66" cy="76" r="15" fill="#d97706"/>
+                        <path d="M40 155 Q44 102 66 96 Q88 102 94 155 Z" fill="#faf8f5" stroke="#f5b700" stroke-width="2"/>
+                        <path d="M78 80 Q112 78 124 55 Q132 36 112 34 Q96 34 102 52 Q108 66 138 44" fill="none" stroke="#f5b700" stroke-width="7" stroke-linecap="round"/>
+                        <polygon points="134,36 154,24 148,56" fill="#facc15"/>
+                    </svg>
+                </div>
+
+                <!-- Centered Hero Emblem -->
+                <div class="inline-block">
+                    <div class="sailila-logo-badge px-6 sm:px-9 py-4 rounded-3xl border-4 border-obsidian inline-flex flex-col items-center">
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="text-xs font-extrabold text-obsidian uppercase tracking-widest">अस्सल संगमनेरी चव</span>
+                            <span class="veg-icon !w-3.5 !h-3.5"></span>
+                            <span class="nonveg-icon !w-3.5 !h-3.5"></span>
+                        </div>
+                        <h1 class="font-marathi-display text-4xl sm:text-6xl md:text-7xl text-obsidian leading-none drop-shadow-sm">
+                            हॉटेल न्यू साईलीला
+                        </h1>
+                    </div>
+                </div>
+
+                <!-- Right Hero Tutari -->
+                <div class="hidden sm:block w-24 md:w-32 tutari-right flex-shrink-0 opacity-90">
+                    <svg viewBox="0 0 180 180" class="w-full h-auto" aria-hidden="true">
+                        <ellipse cx="64" cy="64" rx="24" ry="18" fill="#dc2626"/>
+                        <path d="M42 62 Q64 42 86 62 Q72 54 42 62 Z" fill="#facc15"/>
+                        <circle cx="66" cy="76" r="15" fill="#d97706"/>
+                        <path d="M40 155 Q44 102 66 96 Q88 102 94 155 Z" fill="#faf8f5" stroke="#f5b700" stroke-width="2"/>
+                        <path d="M78 80 Q112 78 124 55 Q132 36 112 34 Q96 34 102 52 Q108 66 138 44" fill="none" stroke="#f5b700" stroke-width="7" stroke-linecap="round"/>
+                        <polygon points="134,36 154,24 148,56" fill="#facc15"/>
+                    </svg>
+                </div>
+            </div>
+
+            <p class="text-goldlight font-semibold text-sm sm:text-base tracking-widest uppercase mb-3">
+                पत्ता: निमगाव पागा, संगमनेर, अहिल्यानगर
+            </p>
+
+            <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-white max-w-3xl mx-auto leading-snug mb-8">
+                पै. <span class="text-goldlight">काळा रस्सा</span>, स्पेशल <span class="text-goldlight">ढवारा जेवण</span>, मटण, चिकन, मासे आणि बरच काही 🤩
+            </h2>
+
+            <!-- Pure Static Action CTAs -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="tel:+917498604825"
+                   class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-gold to-goldlight text-obsidian font-extrabold text-base shadow-xl shadow-gold/25 hover:scale-105 transition flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>कॉल: 74986 04825</span>
+                </a>
+                <a href="https://maps.app.goo.gl/Tyn1wA2LekA7MXY69?g_st=ic" target="_blank" rel="noopener"
+                   class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-charcoal/95 hover:bg-zinc-800 text-goldlight border-2 border-gold/60 font-bold text-base transition flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-location-dot text-spice"></i>
+                    <span>Google Maps वर लोकेशन पहा</span>
+                </a>
+                <a href="https://wa.me/917498604825?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E0%A4%B9%E0%A5%89%E0%A4%9F%E0%A5%87%E0%A4%B2%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82%20%E0%A4%B8%E0%A4%BE%E0%A4%88%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE!" target="_blank" rel="noopener"
+                   class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-emerald-600/90 hover:bg-emerald-500 text-white font-bold text-base transition flex items-center justify-center gap-2.5">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>WhatsApp संपर्क</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== OWNER SPOTLIGHT & HEARTFELT MARATHI STORY ==================== -->
+    <section id="about" class="py-16 sm:py-24 bg-obsidian relative overflow-hidden border-t border-gold/25">
+        <!-- Warm Red-Orange-Amber Ambient Glows matching sushant saililla_2.jpg -->
+        <div class="absolute top-1/2 -left-24 -translate-y-1/2 w-96 h-96 bg-red-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- LEFT COLUMN: Uploaded Owner Photo (`sushant saililla_2.jpg`) directly ABOVE the Marathi Caption Block -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md group">
+                        <!-- Fiery Red-Orange-Gold Ambient Glow -->
+                        <div class="absolute -inset-2.5 bg-gradient-to-tr from-red-600/45 via-orange-500/40 to-amber-400/45 rounded-[2rem] blur-xl opacity-80 group-hover:opacity-100 transition duration-500"></div>
+
+                        <!-- Unified Royal Gold Card: Photo on Top, Caption Block Directly Below -->
+                        <div class="relative rounded-3xl overflow-hidden border-2 border-gold shadow-2xl bg-charcoal">
+                            <!-- Owner Portrait Image (`sushant saililla_2.jpg`) -->
+                            <div class="relative overflow-hidden bg-gradient-to-br from-red-700 via-orange-600 to-amber-500">
+                                <img src="sushant saililla_2.jpg"
+                                     alt="सुशांत (संचालक) - हॉटेल न्यू साईलीला"
+                                     onerror="if(!this.dataset.triedAlt){this.dataset.triedAlt='1'; this.src='sushant saililla.jpg';}else{this.style.display='none'; this.nextElementSibling.style.display='block';}"
+                                     class="w-full h-[380px] sm:h-[430px] object-cover object-top group-hover:scale-[1.02] transition duration-500">
+
+                                <!-- High-Craft Inline SVG Fallback matching sushant saililla_2.jpg (Red/Orange/Yellow background, smiling bearded man with red tilak, folded arms & striped shirt) -->
+                                <svg style="display:none;" viewBox="0 0 500 500" class="w-full h-[380px] sm:h-[430px]" role="img" aria-label="सुशांत (संचालक) - हॉटेल न्यू साईलीला">
+                                    <defs>
+                                        <linearGradient id="paintBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#dc2626"/>
+                                            <stop offset="50%" stop-color="#ea580c"/>
+                                            <stop offset="100%" stop-color="#facc15"/>
+                                        </linearGradient>
+                                        <pattern id="shirtStripes" width="12" height="12" patternUnits="userSpaceOnUse">
+                                            <rect width="12" height="12" fill="#f8fafc"/>
+                                            <line x1="6" y1="0" x2="6" y2="12" stroke="#93c5fd" stroke-width="2"/>
+                                        </pattern>
+                                    </defs>
+                                    <!-- Artistic Textured Red-Orange-Yellow Background -->
+                                    <rect width="500" height="500" fill="url(#paintBg)"/>
+                                    <circle cx="110" cy="120" r="140" fill="#b91c1c" opacity="0.35"/>
+                                    <circle cx="410" cy="360" r="160" fill="#fef08a" opacity="0.35"/>
+                                    <!-- Hair -->
+                                    <path d="M185 115 Q182 42 252 38 Q322 42 318 115 Q295 75 252 75 Q210 75 185 115 Z" fill="#0f172a"/>
+                                    <!-- Ears -->
+                                    <ellipse cx="187" cy="138" rx="10" ry="18" fill="#8d5524"/>
+                                    <ellipse cx="315" cy="138" rx="10" ry="18" fill="#8d5524"/>
+                                    <!-- Face -->
+                                    <path d="M192 98 Q192 198 251 206 Q310 198 310 98 Q251 74 192 98 Z" fill="#9c6234"/>
+                                    <!-- Red Tilak on Forehead -->
+                                    <circle cx="251" cy="103" r="4.5" fill="#dc2626"/>
+                                    <!-- Eyebrows & Eyes -->
+                                    <path d="M212 120 Q226 113 240 120" fill="none" stroke="#0f172a" stroke-width="4.5" stroke-linecap="round"/>
+                                    <path d="M262 120 Q276 113 290 120" fill="none" stroke="#0f172a" stroke-width="4.5" stroke-linecap="round"/>
+                                    <circle cx="226" cy="129" r="5" fill="#0f172a"/>
+                                    <circle cx="276" cy="129" r="5" fill="#0f172a"/>
+                                    <!-- Beard & Warm Smile -->
+                                    <path d="M194 142 Q196 205 251 209 Q306 205 308 142 Q296 176 251 176 Q206 176 194 142 Z" fill="#1e293b"/>
+                                    <path d="M225 162 Q251 153 277 162" fill="none" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+                                    <path d="M230 166 Q251 182 272 166 Z" fill="#ffffff"/>
+                                    <!-- Neck -->
+                                    <rect x="224" y="196" width="54" height="44" fill="#8d5524"/>
+                                    <!-- Striped Collared Shirt & Folded Arms -->
+                                    <path d="M105 500 Q112 248 205 224 L251 264 L297 224 Q390 248 398 500 Z" fill="url(#shirtStripes)" stroke="#cbd5e1" stroke-width="2"/>
+                                    <polygon points="205,224 251,264 226,282 192,242" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+                                    <polygon points="297,224 251,264 276,282 310,242" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+                                    <!-- Folded Arms -->
+                                    <rect x="132" y="346" width="236" height="68" rx="34" fill="url(#shirtStripes)" stroke="#94a3b8" stroke-width="2"/>
+                                    <path d="M148 378 Q251 392 354 374" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+                                </svg>
+                            </div>
+
+                            <!-- EXACT CAPTION BLOCK DIRECTLY BELOW THE PHOTO -->
+                            <div class="p-6 sm:p-7 bg-gradient-to-b from-charcoal to-obsidian border-t-2 border-gold/50 space-y-4">
+                                <div>
+                                    <h3 class="font-marathi-display text-2xl sm:text-3xl text-goldlight leading-tight">
+                                        सुशांत (संचालक)
+                                    </h3>
+                                    <p class="text-amber-200/90 text-xs sm:text-sm font-semibold mt-1 tracking-wide">
+                                        हॉटेल न्यू साईलीला • निमगाव पागा
+                                    </p>
+                                </div>
+
+                                <blockquote class="border-l-4 border-gold bg-obsidian/90 rounded-r-2xl px-4 py-3.5 shadow-inner">
+                                    <p class="font-marathi-display text-base sm:text-lg text-white leading-relaxed">
+                                        “प्रत्येक पाहुण्याला घरच्यासारखा पाहुणचार आणि अस्सल गावरान चव देणे हाच आमचा ध्यास!”
+                                    </p>
+                                </blockquote>
+
+                                <div class="pt-1">
+                                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/15 border border-gold/45 text-goldlight text-xs sm:text-sm font-bold">
+                                        <i class="fa-solid fa-award text-gold"></i>
+                                        <span>संचालक • हॉटेल न्यू साईलीला परिवार, निमगाव पागा</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: Heartfelt Marathi Story about Hotel New Sailila & Menu -->
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/35 text-goldlight text-xs sm:text-sm font-bold tracking-wide">
+                        <i class="fa-solid fa-heart text-spice"></i>
+                        <span>आमच्याबद्दल • अस्सल चव आणि आपुलकी</span>
+                    </span>
+
+                    <h2 class="font-marathi-display text-3xl sm:text-4xl lg:text-5xl text-white leading-snug">
+                        चवीपेक्षाही मोठी ओळख... <span class="text-goldlight">आपुलकी आणि पाहुणचाराची!</span>
+                    </h2>
+
+                    <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+                        संगमनेरच्या मातीत आणि निमगाव पागाच्या साक्षीने उभं राहिलेलं <strong class="text-white">"हॉटेल न्यू साईलीला"</strong> म्हणजे फक्त जेवणाचं ठिकाण नाही, तर प्रत्येक खवय्याच्या मनात घर करणारी एक गोड भावना आहे. इथे येणारा प्रत्येक पाहुणा आमच्यासाठी फक्त ग्राहक नाही, तर आमच्या कुटुंबाचाच एक भाग आहे. आमच्या प्रत्येक ताटात फक्त मसाले नाहीत, तर मनापासूनची सेवा, स्वच्छता आणि घरगुती आपुलकीची गोड चव आहे.
+                    </p>
+
+                    <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+                        आमच्या जगप्रसिद्ध <strong class="text-goldlight">पै. काळा रस्सा</strong>, अस्सल गावरान <strong class="text-goldlight">स्पेशल ढवारा जेवण</strong>, झणझणीत मटण व चिकन थाळी, आणि ताज्या माशांच्या चवीमागे अस्सल महाराष्ट्राची परंपरा आणि आमच्या हातची मेहनत आहे. पहिल्या घासापासून ते शेवटच्या भाकरीपर्यंत तीच तृप्ती आणि पाहुण्यांच्या चेहऱ्यावरचं समाधान — हीच आमच्या <strong class="text-white">२७,४००+ खवय्यांच्या प्रेमाची</strong> खरी कमाई आहे!
+                    </p>
+
+                    <!-- 4 Highlight Feature Badges -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                        <div class="flex items-center gap-3 px-4 py-3.5 rounded-2xl bg-charcoal border border-gold/30 hover:border-gold/70 transition">
+                            <div class="w-10 h-10 rounded-xl bg-spice/20 text-spice flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-fire-flame-curved"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">चुलीवरचा अस्सल काळा रस्सा</div>
+                                <div class="text-xs text-zinc-400">खास भाजलेल्या काळ्या मसाल्याची चव</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3 px-4 py-3.5 rounded-2xl bg-charcoal border border-gold/30 hover:border-gold/70 transition">
+                            <div class="w-10 h-10 rounded-xl bg-gold/20 text-goldlight flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-crown"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">पारंपरिक ढवारा जेवण</div>
+                                <div class="text-xs text-zinc-400">गावरान पंगतीचा अस्सल थाट</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3 px-4 py-3.5 rounded-2xl bg-charcoal border border-gold/30 hover:border-gold/70 transition">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-fish"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">ताजे मटण, चिकन व मासे</div>
+                                <div class="text-xs text-zinc-400">दररोज ताज्या साहित्याची हमी</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3 px-4 py-3.5 rounded-2xl bg-charcoal border border-gold/30 hover:border-gold/70 transition">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-hand-holding-heart"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">घरगुती पाहुणचार व स्वच्छता</div>
+                                <div class="text-xs text-zinc-400">संपूर्ण कुटुंबासाठी उत्तम व्यवस्था</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DUAL ANIMATED DISHES MARQUEE (LEFT-TO-RIGHT & RIGHT-TO-LEFT) ==================== -->
+    <section id="dishes" class="py-16 sm:py-24 bg-charcoal border-t border-gold/20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-12 reveal">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/35 text-goldlight text-xs sm:text-sm font-bold mb-3">
+                <i class="fa-solid fa-utensils"></i>
+                <span>आमचे खास पदार्थ • Signature Dishes</span>
+            </span>
+            <h2 class="font-marathi-display text-3xl sm:text-5xl text-white">
+                चवीने खाणारांना <span class="text-goldlight">हॉटेल न्यू साईलीला</span> चीच ओढ!
+            </h2>
+            <p class="text-zinc-400 text-sm sm:text-base mt-2 max-w-2xl mx-auto">
+                गरमागरम पै. काळा रस्सा, शाही मटण-चिकन थाळी, कुरकुरीत मासे फ्राय आणि पारंपरिक ढवारा मेजवानी
+            </p>
+        </div>
+
+        <!-- Row 1: Right to Left -->
+        <div class="marquee-wrapper mb-6">
+            <div id="marquee-row-1" class="marquee-track marquee-rtl"></div>
+        </div>
+
+        <!-- Row 2: Left to Right -->
+        <div class="marquee-wrapper">
+            <div id="marquee-row-2" class="marquee-track marquee-ltr"></div>
+        </div>
+    </section>
+
+    <!-- ==================== SPECIAL DHAWARA & KALA RASSA SPOTLIGHT ==================== -->
+    <section id="dhawara" class="py-16 sm:py-24 bg-obsidian border-t border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="rounded-3xl bg-gradient-to-br from-charcoal via-obsidian to-charcoal border-2 border-gold/40 p-6 sm:p-10 lg:p-12 shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    <div class="lg:col-span-6 space-y-5">
+                        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-spice/20 border border-spice/40 text-amber-300 text-xs sm:text-sm font-bold">
+                            <i class="fa-solid fa-fire text-spice"></i>
+                            <span>संगमनेरची शान • स्पेशल आकर्षण</span>
+                        </span>
+                        <h2 class="font-marathi-display text-3xl sm:text-5xl text-goldlight leading-tight">
+                            पै. काळा रस्सा आणि स्पेशल ढवारा जेवण
+                        </h2>
+                        <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+                            अस्सल चुलीवर भाजलेलं सुकं खोबरं, कांदा, तीळ आणि खास गावरान गरम मसाल्यांपासून तयार होणारा आमचा <strong class="text-white">पै. काळा रस्सा</strong> आणि पारंपरिक पंगतीची आठवण करून देणारं <strong class="text-goldlight">स्पेशल ढवारा जेवण</strong> — एकदा चव घेतली की पुन्हा नक्की येणार!
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="bg-obsidian/90 p-4 rounded-2xl border border-zinc-800 hover:border-gold/45 transition flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-spice/15 text-spice flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-bowl-hot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-goldlight text-sm sm:text-base">अस्सल पै. काळा रस्सा</h4>
+                                    <p class="text-xs text-zinc-400 mt-1 leading-relaxed">झणझणीत काळा मसाला, मऊसूत मटण व गावरान चिकनची अप्रतिम चव.</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-obsidian/90 p-4 rounded-2xl border border-zinc-800 hover:border-gold/45 transition flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-utensils"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-goldlight text-sm sm:text-base">मटण, चिकन, मासे व थाळ्या</h4>
+                                    <p class="text-xs text-zinc-400 mt-1 leading-relaxed">मटण थाळी, चिकन थाळी, कुरकुरीत फ्राय मासे, गरमागरम बाजरीची भाकरी आणि इंद्रायणी भात.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6">
+                        <div class="relative rounded-3xl overflow-hidden border-2 border-gold shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=1000&q=80"
+                                 alt="स्पेशल ढवारा जेवण आणि मटण थाळी"
+                                 onerror="this.src='https://placehold.co/800x600/141414/f5b700?text=Special+Dhawara+Thali'"
+                                 class="w-full h-80 sm:h-96 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 bg-obsidian/90 backdrop-blur-md border border-gold/40 px-4 py-3 rounded-2xl">
+                                <div>
+                                    <div class="text-xs text-goldlight font-bold">हॉटेल न्यू साईलीला स्पेशल</div>
+                                    <div class="text-sm sm:text-base font-extrabold text-white">स्पेशल ढवारा व शाही मटण थाळी</div>
+                                </div>
+                                <a href="tel:+917498604825" class="px-4 py-2 rounded-xl bg-gold text-obsidian font-extrabold text-xs sm:text-sm hover:brightness-110 transition">
+                                    चौकशी करा
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATIC FILTERABLE MARATHI MENU CARD ==================== -->
+    <section id="menu" class="py-16 sm:py-24 bg-charcoal border-t border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center mb-10">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/35 text-goldlight text-xs sm:text-sm font-bold mb-3">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>संपूर्ण मेनू कार्ड • Menu Showcase</span>
+                </span>
+                <h2 class="font-marathi-display text-3xl sm:text-5xl text-white">
+                    आमचा <span class="text-goldlight">अस्सल गावरान</span> मेनू
+                </h2>
+                <p class="text-zinc-400 text-sm sm:text-base mt-2">
+                    विभाग निवडा आणि आमच्या खास पदार्थांची माहिती पहा
+                </p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div id="menu-tabs" class="flex items-center justify-start sm:justify-center gap-2.5 overflow-x-auto no-scrollbar pb-4 mb-8"></div>
+
+            <!-- Menu Cards Grid -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </div>
+    </section>
+
+    <!-- ==================== INSTAGRAM GALLERY (@hotel_sailila.nimgaonbk) ==================== -->
+    <section id="gallery" class="py-16 sm:py-24 bg-obsidian border-t border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-pink-500/15 border border-pink-500/35 text-pink-300 text-xs sm:text-sm font-bold mb-3">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>@hotel_sailila.nimgaonbk • 485 Posts • 27.4K Followers</span>
+                    </span>
+                    <h2 class="font-marathi-display text-3xl sm:text-5xl text-white">
+                        आमची <span class="text-goldlight">फूड गॅलरी</span>
+                    </h2>
+                </div>
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener"
+                   class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-gradient-to-r from-pink-600 via-red-500 to-amber-500 text-white font-bold text-sm shadow-lg hover:scale-105 transition self-start sm:self-auto">
+                    <i class="fa-brands fa-instagram text-lg"></i>
+                    <span>Instagram वर फॉलो करा</span>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener" class="group relative rounded-3xl overflow-hidden border border-zinc-800 hover:border-gold transition shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80" alt="पै. काळा रस्सा स्पेशल" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs font-bold text-goldlight">पै. काळा रस्सा स्पेशल</span>
+                        <h3 class="text-base font-bold text-white mt-0.5">अस्सल संगमनेरी काळा रस्सा मटण</h3>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener" class="group relative rounded-3xl overflow-hidden border border-zinc-800 hover:border-gold transition shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=800&q=80" alt="स्पेशल ढवारा जेवण" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs font-bold text-goldlight">ढवारा मेजवानी</span>
+                        <h3 class="text-base font-bold text-white mt-0.5">स्पेशल ढवारा जेवण व थाळी</h3>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener" class="group relative rounded-3xl overflow-hidden border border-zinc-800 hover:border-gold transition shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=800&q=80" alt="मासे फ्राय स्पेशल" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs font-bold text-goldlight">सीफूड स्पेशल</span>
+                        <h3 class="text-base font-bold text-white mt-0.5">कुरकुरीत तवा फ्राय मासे</h3>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener" class="group relative rounded-3xl overflow-hidden border border-zinc-800 hover:border-gold transition shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80" alt="गावरान चिकन हंडी" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs font-bold text-goldlight">हंडी स्पेशल</span>
+                        <h3 class="text-base font-bold text-white mt-0.5">स्पेशल गावरान चिकन व मटण हंडी</h3>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener" class="group relative rounded-3xl overflow-hidden border border-zinc-800 hover:border-gold transition shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80" alt="व्हेज स्पेशल थाळी" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs font-bold text-emerald-400">शुद्ध शाकाहारी</span>
+                        <h3 class="text-base font-bold text-white mt-0.5">स्पेशल महाराष्ट्रीयन व्हेज थाळी</h3>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener" class="group relative rounded-3xl overflow-hidden border border-zinc-800 hover:border-gold transition shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80" alt="दम बिर्याणी" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs font-bold text-goldlight">बिर्याणी स्पेशल</span>
+                        <h3 class="text-base font-bold text-white mt-0.5">शाही मटण व चिकन दम बिर्याणी</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GOOGLE MAPS & LOCATION SECTION ==================== -->
+    <section id="location" class="py-16 sm:py-24 bg-charcoal border-t border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center mb-12">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/35 text-goldlight text-xs sm:text-sm font-bold mb-3">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>आमचा पत्ता आणि नकाशा • Visit Us</span>
+                </span>
+                <h2 class="font-marathi-display text-3xl sm:text-5xl text-white">
+                    निमगाव पागा, <span class="text-goldlight">संगमनेर</span> येथे नक्की भेट द्या!
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Left Contact Details Card -->
+                <div class="lg:col-span-5 bg-obsidian rounded-3xl border-2 border-gold/35 p-6 sm:p-8 flex flex-col justify-between space-y-6 shadow-2xl">
+                    <div class="space-y-5">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/40 text-goldlight flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-hotel"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-marathi-display text-2xl text-goldlight">हॉटेल न्यू साईलीला</h3>
+                                <p class="text-xs text-zinc-400">Hotel New Sailila • Family Restaurant</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4 pt-2 border-t border-zinc-800">
+                            <div class="flex items-start gap-3.5">
+                                <i class="fa-solid fa-location-dot text-spice text-lg mt-1"></i>
+                                <div>
+                                    <div class="text-xs text-zinc-400 uppercase font-semibold">पत्ता (Address)</div>
+                                    <div class="text-sm sm:text-base font-bold text-white mt-0.5">
+                                        निमगाव पागा, संगमनेर, अहिल्यानगर, महाराष्ट्र
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <i class="fa-solid fa-phone text-goldlight text-lg mt-1"></i>
+                                <div>
+                                    <div class="text-xs text-zinc-400 uppercase font-semibold">संपर्क नंबर (Phone)</div>
+                                    <div class="flex flex-wrap gap-3 mt-1">
+                                        <a href="tel:+917498604825" class="text-sm sm:text-base font-extrabold text-goldlight hover:underline">74986 04825</a>
+                                        <span class="text-zinc-600">/</span>
+                                        <a href="tel:+919975437181" class="text-sm sm:text-base font-extrabold text-goldlight hover:underline">9975437181</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <i class="fa-solid fa-clock text-emerald-400 text-lg mt-1"></i>
+                                <div>
+                                    <div class="text-xs text-zinc-400 uppercase font-semibold">वेळ (Opening Hours)</div>
+                                    <div class="text-sm sm:text-base font-semibold text-white mt-0.5">
+                                        दररोज सकाळी ११:०० ते रात्री ११:०० वाजेपर्यंत
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3 pt-4 border-t border-zinc-800">
+                        <a href="https://maps.app.goo.gl/Tyn1wA2LekA7MXY69?g_st=ic" target="_blank" rel="noopener"
+                           class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-gold to-goldlight text-obsidian font-extrabold text-sm sm:text-base shadow-lg hover:brightness-110 transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span>Google Maps वर लोकेशन उघडा</span>
+                        </a>
+                        <a href="tel:+917498604825"
+                           class="w-full py-3 px-5 rounded-2xl bg-charcoal hover:bg-zinc-800 border border-gold/40 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-phone-volume text-goldlight"></i>
+                            <span>थेट कॉल करा: 74986 04825</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Embedded Google Map -->
+                <div class="lg:col-span-7 rounded-3xl overflow-hidden border-2 border-gold/35 shadow-2xl min-h-[360px] sm:min-h-[430px] bg-obsidian relative">
+                    <iframe
+                        title="हॉटेल न्यू साईलीला लोकेशन - निमगाव पागा, संगमनेर"
+                        src="https://www.google.com/maps?q=Nimgaon+Paga,+Sangamner,+Maharashtra&output=embed"
+                        class="w-full h-full min-h-[360px] sm:min-h-[430px] border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-obsidian border-t border-gold/25 py-10 px-4 sm:px-6 text-center">
+        <div class="max-w-5xl mx-auto space-y-4">
+            <div class="font-marathi-display text-2xl sm:text-3xl text-goldlight">हॉटेल न्यू साईलीला</div>
+            <p class="text-zinc-400 text-xs sm:text-sm">
+                पत्ता: निमगाव पागा, संगमनेर, अहिल्यानगर • ☎️ 74986 04825 / 9975437181
+            </p>
+            <div class="flex items-center justify-center gap-4 pt-1">
+                <a href="https://www.instagram.com/hotel_sailila.nimgaonbk/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-charcoal border border-zinc-700 hover:border-pink-500 text-pink-400 flex items-center justify-center transition" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://maps.app.goo.gl/Tyn1wA2LekA7MXY69?g_st=ic" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-charcoal border border-zinc-700 hover:border-gold text-goldlight flex items-center justify-center transition" aria-label="Google Maps">
+                    <i class="fa-solid fa-location-dot"></i>
+                </a>
+                <a href="tel:+917498604825" class="w-10 h-10 rounded-full bg-charcoal border border-zinc-700 hover:border-emerald-500 text-emerald-400 flex items-center justify-center transition" aria-label="Call">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+            </div>
+            <p class="text-zinc-600 text-xs pt-3">
+                © 2026 हॉटेल न्यू साईलीला (Hotel New Sailila). सर्व हक्क राखीव.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING QUICK CALL & WHATSAPP BUTTONS ==================== -->
+    <div class="fixed bottom-5 right-5 z-30 flex flex-col gap-3">
+        <a href="https://wa.me/917498604825?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E0%A4%B9%E0%A5%89%E0%A4%9F%E0%A5%87%E0%A4%B2%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82%20%E0%A4%B8%E0%A4%BE%E0%A4%88%E0%A4%B2%E0%A5%80%E0%A4%B2%E0%A4%BE!" target="_blank" rel="noopener"
+           class="w-13 h-13 p-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-xl flex items-center justify-center transition hover:scale-110" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:+917498604825"
+           class="w-13 h-13 p-3.5 rounded-full bg-gold hover:bg-goldlight text-obsidian shadow-xl flex items-center justify-center transition hover:scale-110" aria-label="Call">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- ==================== JAVASCRIPT: SPLASH, MARQUEE, MENU FILTER & SCROLL REVEAL ==================== -->
+    <script>
+        // 1. Welcome Splash Auto-Dismiss & Brass Tutari Synthesizer
+        function dismissWelcomeSplash() {
+            const splash = document.getElementById('welcome-splash');
+            if (!splash) return;
+            splash.style.opacity = '0';
+            setTimeout(() => {
+                splash.style.display = 'none';
+            }, 700);
+        }
+
+        function playTutariFanfare() {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                const ctx = new AudioCtx();
+                const notes = [
+                    { freq: 261.63, time: 0.0, dur: 0.22 },
+                    { freq: 329.63, time: 0.24, dur: 0.22 },
+                    { freq: 392.00, time: 0.48, dur: 0.28 },
+                    { freq: 523.25, time: 0.78, dur: 0.65 }
+                ];
+                notes.forEach(n => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(n.freq, ctx.currentTime + n.time);
+                    gain.gain.setValueAtTime(0.001, ctx.currentTime + n.time);
+                    gain.gain.exponentialRampToValueAtTime(0.14, ctx.currentTime + n.time + 0.04);
+                    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + n.time + n.dur);
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(ctx.currentTime + n.time);
+                    osc.stop(ctx.currentTime + n.time + n.dur + 0.02);
+                });
+            } catch (e) {
+                // Ignore audio block if browser restricts autoplay
+            }
+        }
+
+        window.addEventListener('load', () => {
+            setTimeout(dismissWelcomeSplash, 4200);
+        });
+
+        // 2. Mobile Navigation Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            menu.classList.toggle('hidden');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        }
+
+        // 3. Dual Infinite Marquee Dishes Data
+        const marqueeDishesRow1 = [
+            { name: 'स्पेशल पै. काळा रस्सा मटण', tag: 'सिग्नेचर डिश', type: 'nonveg', img: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80' },
+            { name: 'शाही मटण थाळी', tag: 'बेस्ट सेलर', type: 'nonveg', img: 'https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=600&q=80' },
+            { name: 'स्पेशल ढवारा जेवण', tag: 'गावरान पंगत', type: 'nonveg', img: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80' },
+            { name: 'कुरकुरीत सुरमई फ्राय', tag: 'मासे स्पेशल', type: 'nonveg', img: 'https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=80' },
+            { name: 'गावरान चिकन काळा रस्सा', tag: 'झणझणीत', type: 'nonveg', img: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80' }
+        ];
+
+        const marqueeDishesRow2 = [
+            { name: 'मटण दम बिर्याणी', tag: 'शाही स्वाद', type: 'nonveg', img: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80' },
+            { name: 'अस्सल महाराष्ट्रीयन व्हेज थाळी', tag: 'शुद्ध शाकाहारी', type: 'veg', img: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80' },
+            { name: 'सुकं मटण फ्राय', tag: 'काळा मसाला', type: 'nonveg', img: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80' },
+            { name: 'तांबडा-पांढरा रस्सा थाळी', tag: 'खास आकर्षण', type: 'nonveg', img: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80' },
+            { name: 'पनीर मसाला व बाजरी भाकरी', tag: 'व्हेज स्पेशल', type: 'veg', img: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80' }
+        ];
+
+        function buildMarqueeCards(items) {
+            const doubled = [...items, ...items];
+            return doubled.map(item => `
+                <div class="w-64 sm:w-72 flex-shrink-0 rounded-2xl bg-obsidian border border-gold/30 hover:border-gold overflow-hidden shadow-lg group transition">
+                    <div class="relative h-40 overflow-hidden">
+                        <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-obsidian/85 border border-gold/40 text-goldlight text-[11px] font-bold">
+                            ${item.tag}
+                        </span>
+                        <span class="absolute top-3 right-3 ${item.type === 'veg' ? 'veg-icon' : 'nonveg-icon'}"></span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-white text-sm sm:text-base truncate">${item.name}</h3>
+                        <p class="text-xs text-zinc-400 mt-1">हॉटेल न्यू साईलीला स्पेशल</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        document.getElementById('marquee-row-1').innerHTML = buildMarqueeCards(marqueeDishesRow1);
+        document.getElementById('marquee-row-2').innerHTML = buildMarqueeCards(marqueeDishesRow2);
+
+        // 4. Filterable Static Marathi Menu Data
+        const menuCategories = [
+            { id: 'all', label: 'सर्व पदार्थ' },
+            { id: 'kalarassa', label: 'पै. काळा रस्सा' },
+            { id: 'thali', label: 'मटण व चिकन थाळी' },
+            { id: 'fish', label: 'मासे स्पेशल' },
+            { id: 'dhawara', label: 'स्पेशल ढवारा' },
+            { id: 'veg', label: 'व्हेज स्पेशल' }
+        ];
+
+        const menuItems = [
+            { name: 'पै. काळा रस्सा मटण प्लेट', desc: 'अस्सल चुलीवरच्या काळ्या मसाल्यात शिजवलेले मऊसूत मटण', price: '₹260', cat: 'kalarassa', type: 'nonveg', badge: 'सुपरहिट' },
+            { name: 'पै. काळा रस्सा चिकन प्लेट', desc: 'झणझणीत काळा रस्सा आणि गावरान मसाल्यांची अस्सल चव', price: '₹200', cat: 'kalarassa', type: 'nonveg', badge: 'खास' },
+            { name: 'स्पेशल मटण थाळी', desc: 'काळा रस्सा, सुकं मटण, आळणी सूप, २ भाकरी/चपाती, इंद्रायणी भात', price: '₹340', cat: 'thali', type: 'nonveg', badge: 'बेस्ट सेलर' },
+            { name: 'स्पेशल चिकन थाळी', desc: 'चिकन काळा रस्सा, चिकन फ्राय, अंडा करी, २ भाकरी व भात', price: '₹260', cat: 'thali', type: 'nonveg', badge: 'लोकप्रिय' },
+            { name: 'स्पेशल ढवारा जेवण (पंगत)', desc: 'पारंपरिक ढवारा पद्धतीचे अस्सल गावरान मटण, रस्सा, भाकरी व भात', price: '₹380', cat: 'dhawara', type: 'nonveg', badge: 'स्पेशल' },
+            { name: 'स्पेशल मटण हंडी (फुल)', desc: 'संपूर्ण कुटुंबासाठी अस्सल काळ्या मसाल्यातील मटण हंडी', price: '₹750', cat: 'dhawara', type: 'nonveg', badge: 'फॅमिली पॅक' },
+            { name: 'सुरमई तवा फ्राय', desc: 'ताजी सुरमई कोकणी व गावरान मसाल्यात कुरकुरीत तळलेली', price: '₹320', cat: 'fish', type: 'nonveg', badge: 'ताजे मासे' },
+            { name: 'मासे थाळी स्पेशल', desc: 'फ्राय मासे, झणझणीत फिश करी, सोलकढी, भाकरी आणि भात', price: '₹290', cat: 'fish', type: 'nonveg', badge: 'सीफूड' },
+            { name: 'स्पेशल महाराष्ट्रीयन व्हेज थाळी', desc: 'पनीर भाजी, सुकी भाजी, आमटी, २ भाकरी/चपाती, जीरा राईस, पापड', price: '₹190', cat: 'veg', type: 'veg', badge: 'शाकाहारी' },
+            { name: 'पनीर काळा मसाला', desc: 'शाकाहारी खवय्यांसाठी खास काळ्या मसाल्यातील पनीर', price: '₹210', cat: 'veg', type: 'veg', badge: 'व्हेज खास' },
+            { name: 'गरमागरम बाजरी / ज्वारी भाकरी', desc: 'चुलीवर भाजलेली अस्सल गावरान भाकरी', price: '₹25', cat: 'veg', type: 'veg', badge: 'ताजी' },
+            { name: 'मटण दम बिर्याणी', desc: 'सुगंधी बासमती तांदूळ आणि मसालेदार मटणाची शाही बिर्याणी', price: '₹280', cat: 'thali', type: 'nonveg', badge: 'शाही' }
+        ];
+
+        let activeCategory = 'all';
+
+        function renderMenuTabs() {
+            const container = document.getElementById('menu-tabs');
+            container.innerHTML = menuCategories.map(cat => {
+                const isActive = cat.id === activeCategory;
+                return `
+                    <button onclick="setMenuCategory('${cat.id}')"
+                        class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition ${
+                            isActive
+                                ? 'bg-gradient-to-r from-gold to-goldlight text-obsidian shadow-lg'
+                                : 'bg-obsidian text-zinc-300 border border-zinc-800 hover:border-gold/50 hover:text-goldlight'
+                        }">
+                        ${cat.label}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function renderMenuGrid() {
+            const grid = document.getElementById('menu-grid');
+            const filtered = activeCategory === 'all'
+                ? menuItems
+                : menuItems.filter(item => item.cat === activeCategory);
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="rounded-2xl bg-obsidian border border-zinc-800 hover:border-gold/50 p-5 flex flex-col justify-between transition shadow-lg">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2.5">
+                            <div class="flex items-center gap-2">
+                                <span class="${item.type === 'veg' ? 'veg-icon' : 'nonveg-icon'}"></span>
+                                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-gold/15 text-goldlight border border-gold/30">
+                                    ${item.badge}
+                                </span>
+                            </div>
+                            <span class="text-base sm:text-lg font-extrabold text-goldlight">${item.price}</span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-bold text-white">${item.name}</h3>
+                        <p class="text-xs sm:text-sm text-zinc-400 mt-1.5 leading-relaxed">${item.desc}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function setMenuCategory(catId) {
+            activeCategory = catId;
+            renderMenuTabs();
+            renderMenuGrid();
+        }
+
+        renderMenuTabs();
+        renderMenuGrid();
+
+        // 5. Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>
